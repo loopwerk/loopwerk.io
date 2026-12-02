@@ -7,7 +7,7 @@ summary: A review-in-progress of the most anticipated game of all time, complete
 
 It took thirteen long years of waiting, but it's finally here: the biggest, most anticipated, most expensive game of all time. I bought a PlayStation 5 just to play this game, because I didn't want to wait for the PC release. Okay, I also wanted to replay Bloodborne and try the Demon's Souls remake, but mostly I bought it for GTA 6. With console prices at an all-time high, that should tell you how badly I wanted to play this game.
 
-I'm about fifty hours in and my save game says 55% completion, so this is not my final review. Consider this my thoughts so far, a review-in-progress.
+I'm about forty hours in and my save game says 55% completion, so this is not my final review. Consider this my thoughts so far, a review-in-progress.
 
 ![GTA 6 promo image](/journal/images/gta6.webp)
 
@@ -44,7 +44,7 @@ I would love a proper save system where loading a save puts you and the world ba
 ## The controls are insane
 Basically every button has multiple uses, with short and long presses. And they are inconsistent too. Like focusing on a person to talk to them is the left trigger on foot, and long-pressing d-pad up in the car. Outside of the car that same press brings up the WAiNK app. Shooting while driving means having to use both the right trigger and the right bumper at the same time. So now you're accelerating with your middle finger, while shooting with your index finger. There really are too many buttons, that work in illogical and inconsistent ways.
 
-Fifty hours in and I am still long-pressing the wrong button to change radio channels.
+Forty hours in and I am still long-pressing the wrong button to change radio channels.
 
 ## Driving doesn't feel good
 GTA has always felt pretty bad when it comes to driving the cars, and really bad when it comes to motorcycles. And with a game this huge, without any sort of fast travel system, there is so much driving to do. There are entire mission chains where you're just driving from A to B to deliver stuff (cars, packages, whatever). It's just not a lot of fun, I feel like I am playing commute simulator.
