@@ -39,12 +39,14 @@ let package = Package(
       ],
       exclude: [
         "Resources/background.pxd",
+        "Resources/background-journal.pxd",
         "Resources/opengraph.pxd",
         "csv",
       ],
       resources: [
         .copy("Resources/prism-svelte.js"),
         .copy("Resources/background.png"),
+        .copy("Resources/background-journal.png"),
         .copy("Resources/main.ttf"),
         .copy("Resources/title.ttf"),
       ]

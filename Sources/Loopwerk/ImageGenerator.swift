@@ -4,6 +4,7 @@ import SwiftGD
 
 class ImageGenerator {
   private let background: Image
+  private let journalBackground: Image
   private let fontSize: Double
   private let titleFontPath: String
   private let bodyFontPath: String
@@ -12,7 +13,9 @@ class ImageGenerator {
   init?() {
     guard
       let backgroundURL = Bundle.module.url(forResource: "background", withExtension: "png"),
+      let journalBackgroundURL = Bundle.module.url(forResource: "background-journal", withExtension: "png"),
       let backgroundImage = Image(url: backgroundURL),
+      let journalBackgroundImage = Image(url: journalBackgroundURL),
       let titleFontURL = Bundle.module.url(forResource: "title", withExtension: "ttf"),
       let bodyFontURL = Bundle.module.url(forResource: "main", withExtension: "ttf")
     else {
@@ -20,14 +23,23 @@ class ImageGenerator {
       return nil
     }
     background = backgroundImage
+    journalBackground = journalBackgroundImage
     titleFontPath = titleFontURL.path
     bodyFontPath = bodyFontURL.path
     fontSize = 42
   }
 
   func generate(article: Item<ArticleMetadata>, outputPath: String) {
-    guard let image = background.cloned() else { return }
-
+    let image: Image?
+    
+    if article.section == .journal {
+      image = journalBackground.cloned()
+    } else {
+      image = background.cloned()
+    }
+    
+    guard let image = image else { return }
+    
     let wrappedText = article.title.splitByLineWidth(width: 26)
 
     // Draw the title on the image
