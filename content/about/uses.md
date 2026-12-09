@@ -20,7 +20,8 @@ My desk setup is built around one ultrawide screen for everything: work, gaming,
 - Apple Magic Trackpad - I much prefer a trackpad over a mouse for everyday use, because of gestures.
 - Gaming PC (Ryzen 7 9800X3D, RTX 5080, 32 GB) - connected to the same LG ultrawide.
 - Logitech G502X gaming mouse - connected to my game PC. I never touch a mouse on macOS.
-- Sony PS5 controller - I prefer most PC games with a controller, and Sony makes the best one.
+- PlayStation 5 - for those few games I can't get on PC. It's also connected to the LG screen.
+- Two Sony PS5 controllers - obviously for the PS5, but also for the PCD. I prefer most PC games with a controller, and Sony makes the best one.
 - Microsoft Xbox Series X/S controller - I bought this one before the PS5 controller, and rarely use it since. But some games don't work properly with the PS5 controller so I'm glad I still own this one.
 
 ### Gadgets
