@@ -1,6 +1,6 @@
 ---
 tags: review
-summary: A review-in-progress of the most anticipated game of all time, completely spoiler-free.
+summary: A review of the most anticipated game of all time, completely spoiler-free.
 ---
 
 # Grand Theft Auto 6
@@ -8,6 +8,9 @@ summary: A review-in-progress of the most anticipated game of all time, complete
 It took thirteen long years of waiting, but it's finally here: the biggest, most anticipated, most expensive game of all time. I bought a PlayStation 5 just to play this game, because I didn't want to wait for the PC release. Okay, I also wanted to replay Bloodborne and try the Demon's Souls remake, but mostly I bought it for GTA 6. With console prices at an all-time high, that should tell you how badly I wanted to play this game.
 
 I'm about forty hours in and my save game says 55% completion, so this is not my final review. Consider this my thoughts so far, a review-in-progress.
+
+> [!UPDATE]
+> **December 22**: Eighty hours later, and I've added a chapter at the end with my final score, now that I finished the game.
 
 ![GTA 6 promo image](/journal/images/gta6.webp)
 
@@ -92,3 +95,31 @@ Despite all my criticisms, at this point I would rate the game an 8 out of 10. I
 This is a game you can play for hundreds of hours, and you'll continue to find new events, new ways to approach missions, new things to do. The depth and scale of GTA 6 is mind-boggling, and I highly recommend it.
 
 Now if you'll excuse me, I have to get back into the game...
+
+## Update: the final score after I finished the game
+On December 21 I finished the story, after about 120 hours of playtime. Overall story progression is at 69%.
+
+I'm dropping the score to a 7.5 out of 10, down from my earlier score of 8, and it's all because of the story.
+
+**There will be spoilers beyond this point!**
+
+The story was sadly a huge letdown. Basically it's all about a hard-drive with some "kompromat" on a senator, that some people are willing to kill a lot of other people over. I'm still not really sure how Giorgio and Mattia are involved with this? Why did Mattia get Jason and Lucia to pick up the hard-drive? How did Méndez know the drive was there, and why didn't he just get it? And what the hell was the deal with the statue? The story that gets started in chapter one basically gets put on hold all the way until chapter four, and in the mean time you're helping Dre'Quan with bullshit music PR jobs, and a big bank robbery. Didn't we do exactly the same thing in GTA 5, but bigger and better?
+
+I loved Cal, what an amazing NPC. But after chapter one, he's more or less gone from the story. Raul was a cool NPC, but that leads into a very weakly motivated revenge story, about getting back on Kordell and his gang of bodybuilders. Méndez is set up as the big bad, but is barely in the game. All the way in chapter four Giorgio is introduced who, in the last hour of the game, screws you over. Okay, so he's the big bad? But why would I care about this dude that I've just met? He's not been part of the story at all so far. Also, why does he even screw you over to begin with? Why does your pardon not work out in the end? The story is so sloppy. And they had thirteen years to write this!
+
+I also did not like how basically every chapter did the same "You're starting from zero again!" trick. It sucked a bit after chapter 1, and just got worse each time.
+
+The weird thing is that I listed the story as one of my favorite things in my 40-hour review-in-progress. I think it's because chapters one and two were the highlights for me. The pieces were set in motion, and I was still excited about what the hell was going to happen. I had no idea yet that the answer was a big load of nothing.
+
+After the last big mission, where you steal back 20 tons of cocaine from the coast guard, I was looking forward to finish the story. To be done with it, and move on to another game. But nope, first I had to pay $150,000, which meant grinding, doing some bank robberies, which I really didn't feel like doing anymore. And no, I didn't save up for the full 2 million dollars in the savings account, I ended the game with 1.2 million. I just couldn't be bothered to grind the rest of money together.
+
+Lucia steals the show and is absolutely the star of the game, while Jason has the charisma of a doorknob. I'm sorry, but he's just boring! Lucia even make in-game jokes at Jason's expense, about how boring he is, makes fun of his flat voice. Oh yea so funny ha ha. Or you know, they could've just had two charismatic characters, both plaid by good voice actors? If only.
+
+Some other things that really bothered me in GTA 6, but that I hadn't mentioned in my review so far:
+
+- No way to buy other houses or invest in businesses. There's not even a way to buy cars.
+- Since you can't buy a big mansion with a huge garage, there's no way to see all your owned cars at once, which really limited my desire to even collect them. I ended up basically always driving the same car, and that's it. GTA 5 did this so much better.
+- The phone gets very annoying. There are too many people calling you and sending you texts.
+- The map is honestly too big. It's super impressive how they did this, and the view is also super impressive when you're flying over the city (especially at night), but I can't even guess at the amount of time I've spent driving the concrete highways. I didn't bother with any of the hunting missions up north beyond the first one, because I just couldn't be bothered driving all the way back up there. This game needs a fast-travel system.
+
+So, there you have it. GTA 6 is a technical masterpiece, Lucia is the star of the game, the random events you run into are a lot of fun, but the story was very weak. What a shame.
