@@ -465,6 +465,23 @@ try await Saga(input: "content", output: ".deploy")
     date: feedDate
   ))
 
+  // Atom feed of writing: articles and journal posts
+  .createPage("writing.xml", using: Saga.atomFeed(
+    title: "\(SiteMetadata.name) feed of articles and journal posts",
+    author: SiteMetadata.author,
+    baseURL: SiteMetadata.url,
+    filter: { item in
+      if let article = item as? Item<ArticleMetadata> {
+        return !article.archive
+      }
+      return false
+    },
+    sorting: feedOrder,
+    limit: 20,
+    summary: { ($0 as? Item<ArticleMetadata>)?.metadata.summary },
+    date: feedDate
+  ))
+
   // Atom feed of everything: articles, journal posts and photos
   .createPage("feed.xml", using: Saga.atomFeed(
     title: "\(SiteMetadata.name) feed of everything",

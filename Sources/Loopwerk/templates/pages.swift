@@ -78,13 +78,6 @@ func renderFeeds(context: PageRenderingContext) -> Node {
     article(class: "prose") {
       p { "The following feeds are available to subscribe to:" }
 
-      h2 { "Everything" }
-      ul {
-        li {
-          a(href: "/feed.xml", target: "_blank") { "\(SiteMetadata.url)/feed.xml" }
-        }
-      }
-
       h2 { "Articles" }
       ul {
         li {
@@ -97,7 +90,7 @@ func renderFeeds(context: PageRenderingContext) -> Node {
         li {
           "\(SiteMetadata.url)/articles/tag/[tag]/feed.xml, for example:"
         }
-        ["django", "python", "javascript", "swift", "saga", "sveltekit"].map { tag in
+        ["django", "python", "javascript", "swift"].map { tag in
           li {
             a(href: "/articles/tag/\(tag)/feed.xml", target: "_blank") { "\(SiteMetadata.url)/articles/tag/\(tag)/feed.xml" }
           }
@@ -110,11 +103,25 @@ func renderFeeds(context: PageRenderingContext) -> Node {
           a(href: "/journal/feed.xml", target: "_blank") { "\(SiteMetadata.url)/journal/feed.xml" }
         }
       }
+      
+      h2 { "Articles plus journal" }
+      ul {
+        li {
+          a(href: "/writing.xml", target: "_blank") { "\(SiteMetadata.url)/writing.xml" }
+        }
+      }
 
       h2 { "Photos" }
       ul {
         li {
           a(href: "/photos/feed.xml", target: "_blank") { "\(SiteMetadata.url)/photos/feed.xml" }
+        }
+      }
+      
+      h2 { "Everything" }
+      ul {
+        li {
+          a(href: "/feed.xml", target: "_blank") { "\(SiteMetadata.url)/feed.xml" }
         }
       }
     }
