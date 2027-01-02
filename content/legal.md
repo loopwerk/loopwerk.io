@@ -8,7 +8,7 @@ No photograph may be copied, reproduced, downloaded, distributed, published, mod
 
 Making a photograph available on this website does not grant any license to use it. Unauthorized use is strictly prohibited and may result in legal action.
 
-If you'd like to license or use one of my photographs, please contact me at [kevin@loopwerk.io](mailto:kevin@loopwerk.io).
+If you'd like to license or use one of my photographs, please contact me at [%EMAIL%](mailto:%EMAIL%).
 
 ## Other content
 

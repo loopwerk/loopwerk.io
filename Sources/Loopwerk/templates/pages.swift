@@ -242,7 +242,7 @@ func renderCV(context: ItemRenderingContext<PageMetadata>) -> Node {
 
 func socialLinks() -> Node {
   div(class: "flex gap-[0.8em] md:gap-[1em] [&_a]:block [&_a]:h-[1.5em] md:[&_a]:h-[1.75em] [&_a]:w-[1.5em] md:[&_a]:w-[1.75em]") {
-    a(href: "mailto:kevin@loopwerk.io", title: "Email") {
+    a(href: "mailto:%EMAIL%", title: "Email") {
       Node.raw(#"<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 512 512"><path d="M256 48C141.1 48 48 141.1 48 256s93.1 208 208 208h32v48H256C114.6 512 0 397.4 0 256S114.6 0 256 0S512 114.6 512 256v96 24H488 440c-36.9 0-69.6-17.8-90-45.4c-22 27.6-55.9 45.4-94 45.4c-66.3 0-120-53.7-120-120s53.7-120 120-120c27 0 51.9 8.9 72 24v-8h48v24 80 8c0 35.3 28.7 64 64 64h24V256c0-114.9-93.1-208-208-208zm72 208a72 72 0 1 0 -144 0 72 72 0 1 0 144 0z"/></svg>"#)
     }
 

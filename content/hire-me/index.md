@@ -42,4 +42,4 @@ I work fully remote from my own office in Winterswijk, the Netherlands. I work f
 
 ## Let's work together!
 
-Email me at <kevin@loopwerk.io> to discuss your project.
+Email me at [%EMAIL%](mailto:%EMAIL%) to discuss your project.

@@ -246,7 +246,7 @@ private func writtenBy() -> Node {
       "Written by Kevin Renskers, a freelance software engineer with over 25 years of experience. Subscribe to one of the"
       a(href: "/feeds/") { "RSS feeds" }
       %", or "
-      a(href: "mailto:kevin@loopwerk.io") { "get in touch" }
+      a(href: "mailto:%EMAIL%") { "get in touch" }
       %" if you have questions or feedback about this article."
 
       if SiteMetadata.available {

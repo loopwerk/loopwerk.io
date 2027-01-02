@@ -24,6 +24,11 @@ enum SiteMetadata {
     .path
 }
 
+/// Replace the `%EMAIL%` placeholder with the entity-encoded email address.
+func replaceEmailPlaceholder(in text: String) -> String {
+  text.replacingOccurrences(of: "%EMAIL%", with: "&#107;&#101;&#118;&#105;&#110;&#64;&#108;&#111;&#111;&#112;&#119;&#101;&#114;&#107;&#46;&#105;&#111;")
+}
+
 struct ArticleMetadata: Metadata {
   let tags: [String]
   let summary: String?
@@ -223,7 +228,7 @@ let journalProcessor = sequence(
   ),
   syntaxHighlight,
   publicationDateInFilename,
-  expandTags
+  expandTags,
 )
 
 let articleProcessor = sequence(journalProcessor, permalink)
@@ -359,7 +364,7 @@ try await Saga(input: "content", output: ".deploy")
     folder: "open-source/support",
     metadata: PageMetadata.self,
     readers: [.parsleyMarkdownReader],
-    itemProcessor: swiftSoupProcessor(convertAsides, processExternalLinks),
+    itemProcessor: pageProcessor,
     writers: [.itemWriter(swim(renderPage))]
   )
   .register(
@@ -512,10 +517,11 @@ try await Saga(input: "content", output: ".deploy")
     cv.body = cv.body.replacingOccurrences(of: "<p>{{ cv_projects }}</p>", with: projects.joined(separator: "\n"))
   }
 
-  // Minify all HTML output (prod only)
+  // Replace email placeholder and minify HTML output (prod only)
   .postProcess { html, path in
-    guard !Saga.isDev, path.extension != "md" else { return html }
-    return Bonsai.minifyHTML(html)
+    let fixed = replaceEmailPlaceholder(in: html)
+    guard !Saga.isDev, path.extension == "html" else { return fixed }
+    return Bonsai.minifyHTML(fixed)
   }
 
   // Markdown twins, for content negotiation (see nginx.conf)

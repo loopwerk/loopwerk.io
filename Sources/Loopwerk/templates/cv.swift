@@ -28,10 +28,10 @@ func renderCVDocument(item: Item<PageMetadata>) -> Node {
           img(alt: "A photo of Kevin", src: "kevin-cv.jpg")
           div {
             h1 { item.title }
-            Node.raw(String(item.body[..<headerEnd]))
+            Node.raw(replaceEmailPlaceholder(in: String(item.body[..<headerEnd])))
           }
         }
-        Node.raw(String(item.body[headerEnd...]))
+        Node.raw(replaceEmailPlaceholder(in: String(item.body[headerEnd...])))
       }
     },
   ]

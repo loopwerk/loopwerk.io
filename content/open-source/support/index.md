@@ -18,10 +18,10 @@ Support is usually provided as a short engagement or billed by the hour. You'll 
 
 ## Who this is for
 
-This is intended for companies and teams that rely on my open source projects in production.  
+This is intended for companies and teams that rely on my open source projects in production.
 
 It's probably not a good fit for hobby projects, student work, or general programming questions unrelated to these projects.
 
 ## Contact
 
-You can email me at <kevin@loopwerk.io>, or reach out to me on [LinkedIn](https://www.linkedin.com/in/kevinrenskers/) or [Mastodon](https://hachyderm.io/@kevinrenskers).
+You can email me at [%EMAIL%](mailto:%EMAIL%), or reach out to me on [LinkedIn](https://www.linkedin.com/in/kevinrenskers/) or [Mastodon](https://hachyderm.io/@kevinrenskers).

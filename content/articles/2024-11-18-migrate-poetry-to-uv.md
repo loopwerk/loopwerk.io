@@ -17,7 +17,7 @@ While uv sadly doesn't come with a migration command (yet), we _can_ use PDM's m
 name = "poetrytest"
 version = "0.1.0"
 description = ""
-authors = ["Kevin Renskers <kevin@loopwerk.io>"]
+authors = ["Kevin Renskers <info@example.com>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
@@ -52,7 +52,7 @@ We start by running `uvx pdm import pyproject.toml`. This will modify the `pypro
 name = "poetrytest"
 version = "0.1.0"
 description = ""
-authors = ["Kevin Renskers <kevin@loopwerk.io>"]
+authors = ["Kevin Renskers <info@example.com>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
@@ -88,7 +88,7 @@ build-backend = "pdm.backend"
 
 [project]
 authors = [
-    {name = "Kevin Renskers", email = "kevin@loopwerk.io"},
+    {name = "Kevin Renskers", email = "info@example.com"},
 ]
 requires-python = "<4.0,>=3.13"
 dependencies = [
@@ -115,7 +115,7 @@ prod = [
 
 [project]
 authors = [
-    {name = "Kevin Renskers", email = "kevin@loopwerk.io"},
+    {name = "Kevin Renskers", email = "info@example.com"},
 ]
 requires-python = "<4.0,>=3.13"
 dependencies = [
@@ -144,7 +144,7 @@ version = "0.1.0"
 description = ""
 readme = "README.md"
 authors = [
-    {name = "Kevin Renskers", email = "kevin@loopwerk.io"},
+    {name = "Kevin Renskers", email = "info@example.com"},
 ]
 requires-python = ">=3.13,<4.0"
 dependencies = [

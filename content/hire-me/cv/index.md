@@ -9,7 +9,7 @@ The Netherlands
 
 Senior software engineer. I build web applications and APIs that solve complex problems and still make sense a year later.
 
-**Email** [kevin@loopwerk.io](mailto:kevin@loopwerk.io)
+**Email** [%EMAIL%](mailto:%EMAIL%)
 **Website** [www.loopwerk.io](https://www.loopwerk.io)
 **GitHub** [kevinrenskers](https://github.com/kevinrenskers) and [loopwerk](https://github.com/loopwerk)
 **Mastodon** [@kevinrenskers@hachyderm.io](https://hachyderm.io/@kevinrenskers)
