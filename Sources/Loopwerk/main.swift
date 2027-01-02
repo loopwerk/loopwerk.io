@@ -26,7 +26,10 @@ enum SiteMetadata {
 
 /// Replace the `%EMAIL%` placeholder with the entity-encoded email address.
 func replaceEmailPlaceholder(in text: String) -> String {
-  text.replacingOccurrences(of: "%EMAIL%", with: "&#107;&#101;&#118;&#105;&#110;&#64;&#108;&#111;&#111;&#112;&#119;&#101;&#114;&#107;&#46;&#105;&#111;")
+  let email = "&#107;&#101;&#118;&#105;&#110;&#64;&#108;&#111;&#111;&#112;&#119;&#101;&#114;&#107;&#46;&#105;&#111;"
+  return text
+    .replacingOccurrences(of: "mailto:%EMAIL%", with: "&#109;&#97;&#105;&#108;&#116;&#111;&#58;\(email)")
+    .replacingOccurrences(of: "%EMAIL%", with: email)
 }
 
 struct ArticleMetadata: Metadata {
